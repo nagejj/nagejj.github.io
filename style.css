@@ -514,3 +514,6 @@ b { font-weight: inherit; }
     transition-duration: 0.001ms !important;
   }
 }
+
+/* an empty email in config.js hides the link */
+.email[hidden] { display: none; }

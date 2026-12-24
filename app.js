@@ -22,7 +22,7 @@ document.documentElement.classList.add("js");
 
   /* ---------------- timing tables (film seconds) ----------------
      finishes turning 3.0 | close-up 8.0 | seated 11.5 | desk stops 14.0
-     starts walking 17.0 | stops walking 18.5 | hands come down 22.0 | end 22.7 (no wave in this film) */
+     starts walking 17.0 | stops walking 18.5 | hands come down 21.75 | waves 22.25 | end 22.7 */
   const FILM_END = 22.7;
 
   const SEGMENTS = [                                  // h = scroll length in viewport heights
@@ -34,9 +34,9 @@ document.documentElement.classList.add("js");
     { t: [14.75, 14.75], h: 1.3, id: "work" },
     { t: [14.75, 18.5], h: 1.3 },                     // stands, walks
     { t: [18.5, 18.5], h: 0.9, id: "skills" },
-    { t: [18.5, 21.9], h: 1.0 },                      // raises hands, pulls down
-    { t: [21.9, 21.9], h: 0.9, id: "resume" },
-    { t: [21.9, FILM_END], h: 0.7 },
+    { t: [18.5, 21.75], h: 1.0 },                      // raises hands, pulls down
+    { t: [21.75, 21.75], h: 0.9, id: "resume" },
+    { t: [21.75, FILM_END], h: 0.9 },
     { t: [FILM_END, FILM_END], h: 1.1, id: "contact" }
   ];
 
@@ -46,8 +46,8 @@ document.documentElement.classList.add("js");
     about: [7.6, 8.0, 8.6, 9.4],
     work: [13.6, 14.2, 15.0, 15.6],
     skills: [16.5, 17.0, 19.0, 19.6],
-    resume: [20.7, 21.1, 22.05, 22.3],
-    contact: [22.15, 22.55, 999, 1000]
+    resume: [20.6, 21.0, 21.95, 22.2],
+    contact: [22.05, 22.45, 999, 1000]
   };
 
   // Desktop: sideways shift of the film (vw), keeping him clear of the text.
@@ -87,8 +87,8 @@ document.documentElement.classList.add("js");
   }
 
   const CHIP_START = 16.8, CHIP_STEP = 0.08; // chips appear one by one while he walks
-  const RESUME_DROP = [21.0, 21.9];          // synced to the pull-down
-  const FRAME_DRAW = [22.15, 22.65];         // film ends here (no wave)
+  const RESUME_DROP = [20.9, 21.75];          // synced to the pull-down
+  const FRAME_DRAW = [22.2, 22.65];          // drawn as he waves
 
   /* ---------------- content from config.js ---------------- */
   const $ = (s, r) => (r || document).querySelector(s);
