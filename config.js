@@ -57,12 +57,12 @@ window.CONFIG = {
     experience: [
       { title: "Sr. Full Stack Developer", text: "Urban Ladder · ERP inventory (FastAPI, React)" },
       { title: "Sr. Full Stack .NET Developer", text: "Halliburton · NCT and Agbami HMI (.NET Core, WPF)" },
-      { title: "Sr. Full Stack .NET Developer", text: "Arch Re, Parker Hannifin, Vidya Health, BMW" }
+      { title: "Sr. Full Stack DevOps Engineer", text: "Arch Re, Parker Hannifin, Vidya Health, BMW" }
     ],
     educationTitle: "Education",
     education: { title: "B.E. Computer Science and Engineering", text: "Sree Sowdambika College of Engineering · 2010" },
     button: "Download resume",
-    file: "media/Jegan-Jayachandran-Resume.docx"
+    file: "media/Jegan-Jayachandran-Resume.pdf"
   },
 
   contact: {
